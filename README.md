@@ -1,19 +1,19 @@
-# 📊 SaaS Analytics Dashboard with Power BI & SQL
+# SaaS Analytics Dashboard with Power BI & SQL
 
 This project explores a synthetic SaaS business dataset using SQL Server and Power BI. It presents a complete analytics workflow, from backend SQL views to a professional Power BI dashboard that covers executive KPIs, revenue trends, and churn insights.
 
 ---
 
-## 🚀 Project Highlights
+## Project Highlights
 
-- 💡 Modeled business logic with **SQL views** in SQL Server
-- 📈 Built a multi-page **Power BI dashboard** with interactive slicers and cumulative metrics
-- 📁 Performed a detailed **Exploratory Data Analysis (EDA)** using Python and Jupyter
-- 📘 Fully documented, modular, and portfolio-ready repository
+- Modeled business logic with **SQL views** in SQL Server
+- Built a multi-page **Power BI dashboard** with interactive slicers and cumulative metrics
+- Performed a detailed **Exploratory Data Analysis (EDA)** using Python and Jupyter
+- Fully documented, modular, and portfolio-ready repository
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```
 ravenstack-saas-dashboard/
@@ -46,7 +46,7 @@ ravenstack-saas-dashboard/
 
 ---
 
-## 📊 Dashboard Overview
+## Dashboard Overview
 
 ### Page 1: Executive Summary
 
@@ -71,7 +71,7 @@ ravenstack-saas-dashboard/
 
 ---
 
-## 🧠 SQL Logic Example
+## SQL Logic Example
 
 All visuals are powered by pre-aggregated SQL views. Example:
 
@@ -91,7 +91,7 @@ See `/sql` for all views.
 
 ---
 
-## 📊 Exploratory Data Analysis
+## Exploratory Data Analysis
 
 The project includes a full Python-based EDA notebook that covers:
 
@@ -100,11 +100,11 @@ The project includes a full Python-based EDA notebook that covers:
 - Basic distributions of plan tiers, referral sources, churn rates
 - Monthly signup and subscription trends
 
-📄 File: `notebooks/01_exploratory_analysis.ipynb`
+File: `notebooks/01_exploratory_analysis.ipynb`
 
 ---
 
-## 🛠 Tools Used
+## Tools Used
 
 - SQL Server 2022
 - Power BI Desktop (16:9 layout)
@@ -113,7 +113,7 @@ The project includes a full Python-based EDA notebook that covers:
 
 ---
 
-## 📎 Credits
+## Credits
 
 This project is based on the **RavenStack synthetic SaaS dataset** by River @ Rivalytics.  
 Used with attribution under MIT-like license.
@@ -122,13 +122,7 @@ Used with attribution under MIT-like license.
 
 ---
 
-## 📬 Contact
-
-Feel free to reach out via [LinkedIn](https://linkedin.com/in/ignacio-spreafico) if you'd like to discuss this project or SaaS analytics.
-
----
-
-## ✅ Status
+## Status
 
 **✔ Completed** — Ready for sharing as part of my data portfolio.
 
